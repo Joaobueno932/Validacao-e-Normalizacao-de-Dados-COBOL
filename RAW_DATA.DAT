@@ -1,0 +1,16 @@
+ID001     JOAO SILVA                    199001150005000000joao.silva@email.com
+ID002     MARIA SOUZA                   198512300007500000maria.souza@email.com
+ID003     PEDRO ALVES                   199206010003000000pedro.alves@email.com
+ID004     ANA COSTA                     199503200004000000ana.costa@email.com
+ID005     CARLOS PEREIRA                198809100006000000carlos.pereira@email.com
+ID006     LUCIA GOMES                   199107250004500000lucia.gomes@email.com
+ID007     FERNANDA LIMA                 198704050008000000fernanda.lima@email.com
+ID008     ROBERTO SANTOS                199311110005500000roberto.santos@email.com
+ID009     JULIANA OLIVEIRA              199002290006200000juliana.oliveira@email.com
+ID010     MARCOS RODRIGUES              198001010007000000marcos.rodrigues@email.com
+ID011     ERRO ID                       INVALID_ID0000000000erro.id@email.com
+ID012     ERRO DATA                     199013010005000000erro.data@email.com
+ID013     ERRO SALARIO                  19900101INVALID_SALARYerro.salario@email.com
+ID014     ERRO EMAIL                    199001010005000000erro.email
+ID015     MULTIPLOS ERROS               INVALID_IDINVALID_DATEINVALID_SALARYerro.email
+
